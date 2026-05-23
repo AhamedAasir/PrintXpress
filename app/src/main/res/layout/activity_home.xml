@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/px_surface">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="180dp" android:background="@drawable/bg_header" android:gravity="bottom" android:orientation="vertical" android:padding="24dp">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="PrintXpress" android:textColor="@color/white" android:textSize="32sp" android:textStyle="bold" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="Custom print ordering, pickup, and delivery" android:textColor="@color/white" android:textSize="15sp" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+            <com.google.android.material.button.MaterialButton android:id="@+id/productsButton" android:layout_width="match_parent" android:layout_height="56dp" android:text="Browse Products" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/ordersButton" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginTop="10dp" android:text="Track Orders" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/profileButton" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginTop="10dp" android:text="Profile" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/supportButton" style="@style/Widget.Material3.Button.TextButton" android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginTop="10dp" android:text="Design Help and FAQ" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

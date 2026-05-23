@@ -1,0 +1,13 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.PrintXpress" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/px_primary</item>
+        <item name="colorPrimaryDark">@color/px_primary_dark</item>
+        <item name="colorSecondary">@color/px_secondary</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/white</item>
+    </style>
+
+    <style name="Theme.PrintXpress" parent="Base.Theme.PrintXpress" />
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/white">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Design Support" android:textColor="@color/px_text" android:textSize="30sp" android:textStyle="bold" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18dp" android:text="File formats: PDF, PNG, JPG, AI, PSD. Use CMYK color for production files. Keep text and logos inside a safe margin. Add 3 mm bleed on all edges. Use 300 DPI for small print and at least 150 DPI for large banners." android:textColor="@color/px_text" android:textSize="16sp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="22dp" android:text="FAQ" android:textColor="@color/px_primary" android:textSize="22sp" android:textStyle="bold" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="Can I cancel? Orders can be cancelled or rescheduled while status is Processing. What happens after upload? Our team checks bleed, resolution, and color settings before printing. Need help? Contact support@printxpress.local." android:textColor="@color/px_muted" android:textSize="16sp" />
+    </LinearLayout>
+</ScrollView>

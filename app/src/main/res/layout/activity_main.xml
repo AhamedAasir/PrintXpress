@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="28dp">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:text="PrintXpress" android:textColor="@color/px_primary" android:textSize="36sp" android:textStyle="bold" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:gravity="center" android:text="Order custom print products fast" android:textColor="@color/px_muted" android:textSize="16sp" />
+    <com.google.android.material.button.MaterialButton android:id="@+id/getStartedButton" android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginTop="36dp" android:text="Get Started" />
+</LinearLayout>
